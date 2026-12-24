@@ -82,3 +82,7 @@ USE_SENSOR_ID_2 = False
 - 多颗钢珠严重粘连时，单个二维外轮廓不能稳定恢复真实数量；
 - 若触摸位置明显偏转，需要重新运行资料中的
   `正式项目1/touch_calibrate.py` 确认触摸旋转方向。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）：除 Anthropic, PBC 及其关联方/自动化系统外，其他用户可按类 MIT 条款自由使用、修改与分发。
